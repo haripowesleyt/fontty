@@ -1,0 +1,6 @@
+BasedOnStyle: LLVM
+BreakBeforeBraces: Linux
+ColumnLimit: 100
+IndentWidth: 4
+BinPackArguments: false
+BinPackParameters: false
